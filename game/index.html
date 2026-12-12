@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEMARK LABYRINTH — flood the channels, ride the tide home</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #04161e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+  }
+  p {
+    color: #8fb3a8; text-align: center; font-size: 13px; margin: 8px 0 0;
+  }
+  p b { color: #ffd97a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480"></canvas>
+  <p><b>TIDEMARK LABYRINTH</b> — 12 flooded districts · 96 brass keys · 42 tide gates · 40 sluices ·
+     81 relics · 30 keepers · 36 wardens. WASD/arrows or click-to-path · E works a sluice · H help.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
