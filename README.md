@@ -1,7 +1,8 @@
 # TIDEMARK LABYRINTH — flood the channels, ride the tide home
 
 [![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![make.fun entry · rendyhermawan22222-source/makefun-maze-game](https://make.fun/badge/best-maze-game-20261212-1200/rendyhermawan22222-source/makefun-maze-game.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/rendyhermawan22222-source/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/rendyhermawan22222-source/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 The drowned city of Vesskar floods street by street, cell by cell, from its
 sea inlets. You are the lantern-runner: cross each district's maze to the coral
